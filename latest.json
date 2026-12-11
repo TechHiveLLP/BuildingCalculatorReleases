@@ -1,23 +1,23 @@
 {
-  "version": "1.1.50",
+  "version": "1.1.51",
   "notes": "See the release on GitHub for details.",
-  "pub_date": "2026-12-06T05:24:40.000Z",
+  "pub_date": "2026-12-11T17:57:14.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjMwWEd6ak9wUjFKTTZMWk5KNGpoUjhtd20vTDM1ZmNaN0hZTXpYZUJ6ZkNYVGFwWmhCY0VHcXc3S2hLV2ZidG5HNGlWOExnNDRPWDdOTDRXaVlyY1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0NjYzCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Ci92THh5ang1dC9mREllbzJ5NGNMam43c2RadXJOd2llWEZvVHhra1U0N2tKRy9EZWU3dzFIa3VXa2c4a0lJejg5d2Vzb2VhSFo5U2dvb0t5Y3ltSkFBPT0K",
-      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.50/fsiMetrics.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjN5eGJXV05CVjZ6eXVJMkNCb1VjSUY1T01pS2dWOUV2c0c2VE8ybWFLTzduQVN1SmpxTGlHVTR6cHpJZmJVdmlqSTJLZkpMUWRSSVA5QmN2dk9VT1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExODEwCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Cmk5M0JYaC9YV25sWGZVL1NNUUZKNWhySWpaeVdjZ1dBTmU0dEg0Ykl5SnBLT2JZbVBzbmROWFZlRnVkZ3dZWkFlVWprUVgzZ2M0anBLRyt2ZlFyUUNnPT0K",
+      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.51/fsiMetrics.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjMwWEd6ak9wUjFKTTZMWk5KNGpoUjhtd20vTDM1ZmNaN0hZTXpYZUJ6ZkNYVGFwWmhCY0VHcXc3S2hLV2ZidG5HNGlWOExnNDRPWDdOTDRXaVlyY1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0NjYzCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Ci92THh5ang1dC9mREllbzJ5NGNMam43c2RadXJOd2llWEZvVHhra1U0N2tKRy9EZWU3dzFIa3VXa2c4a0lJejg5d2Vzb2VhSFo5U2dvb0t5Y3ltSkFBPT0K",
-      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.50/fsiMetrics.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjN5eGJXV05CVjZ6eXVJMkNCb1VjSUY1T01pS2dWOUV2c0c2VE8ybWFLTzduQVN1SmpxTGlHVTR6cHpJZmJVdmlqSTJLZkpMUWRSSVA5QmN2dk9VT1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExODEwCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Cmk5M0JYaC9YV25sWGZVL1NNUUZKNWhySWpaeVdjZ1dBTmU0dEg0Ykl5SnBLT2JZbVBzbmROWFZlRnVkZ3dZWkFlVWprUVgzZ2M0anBLRyt2ZlFyUUNnPT0K",
+      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.51/fsiMetrics.app.tar.gz"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjMwWEd6ak9wUjFKTTZMWk5KNGpoUjhtd20vTDM1ZmNaN0hZTXpYZUJ6ZkNYVGFwWmhCY0VHcXc3S2hLV2ZidG5HNGlWOExnNDRPWDdOTDRXaVlyY1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0NjYzCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Ci92THh5ang1dC9mREllbzJ5NGNMam43c2RadXJOd2llWEZvVHhra1U0N2tKRy9EZWU3dzFIa3VXa2c4a0lJejg5d2Vzb2VhSFo5U2dvb0t5Y3ltSkFBPT0K",
-      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.50/fsiMetrics.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjN5eGJXV05CVjZ6eXVJMkNCb1VjSUY1T01pS2dWOUV2c0c2VE8ybWFLTzduQVN1SmpxTGlHVTR6cHpJZmJVdmlqSTJLZkpMUWRSSVA5QmN2dk9VT1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExODEwCWZpbGU6ZnNpTWV0cmljcy5hcHAudGFyLmd6Cmk5M0JYaC9YV25sWGZVL1NNUUZKNWhySWpaeVdjZ1dBTmU0dEg0Ykl5SnBLT2JZbVBzbmROWFZlRnVkZ3dZWkFlVWprUVgzZ2M0anBLRyt2ZlFyUUNnPT0K",
+      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.51/fsiMetrics.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2Ni9Qcm1GcTNrQ2w0UWt3SzJmZmtEenJMS3Axc2djUXJhYkRkTlhmdml4bEZwZXlvd00yZ0REci85UFZ2bDZveGlQN3VxTDhaVVdlK3lleG1Wak1VVkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0MzQ1CWZpbGU6ZnNpTWV0cmljc18xLjEuNTBfeDY0LXNldHVwLmV4ZQpoRi9oTEpxdXlaTGhJMVVXSmkxSklHMGdSejlyRmJEVjdSN0hzTkY4WmQ4eEFXSVE2bWZ2V2JEMTlaVHdWTnVXOEVURzl5Z3hPcTBXdlZQTGVGTU9EZz09Cg==",
-      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.50/fsiMetrics_1.1.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2EvTEZEdmk2NjFSNFo1QTE1akN3NWpUNnM5M2M4MlhQOFZ4TWVqMFFZTlJqTWNJR2U0VW53YnF3Z1BjYXBiQnozWWRvZk1hME5BUmhOa1ZoWUdRZEFUODYzaXYvRHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExMzc2CWZpbGU6ZnNpTWV0cmljc18xLjEuNTFfeDY0LXNldHVwLmV4ZQpJdmlWclV0V0EvaUVxdFJzTVZ1NVpHZytwaThGS2FnTE43MlJWMTNNNnp4dG45YkVUZy9TKy9TT2lURWZuc01WbWVuOTNvTlc5azZhNktNUk9vQkJBdz09Cg==",
+      "url": "https://github.com/TechHiveLLP/BuildingCalculatorReleases/releases/download/desktop-v1.1.51/fsiMetrics_1.1.51_x64-setup.exe"
     }
   }
 }
